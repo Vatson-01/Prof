@@ -1,0 +1,26 @@
+{
+  "key.categories.professions": "Профессии",
+  "key.professions.open_screen": "Открыть меню профессий",
+
+  "screen.professions.common.close": "Закрыть",
+  "screen.professions.common.refresh": "Обновить",
+
+  "screen.professions.selection.title": "Выбор профессии",
+  "screen.professions.selection.subtitle": "Выбери профессию. Позже это меню можно открыть клавишей P.",
+
+  "screen.professions.tree.open_skill": "Открыть навык",
+  "screen.professions.tree.reset_profession": "Сбросить профессию",
+  "screen.professions.tree.buy_for_points": "Купить за %s",
+  "screen.professions.tree.skill_points": "Очки: %s",
+  "screen.professions.tree.drag_hint": "Тащи ЛКМ, крути колесо для перемещения, Shift + колесо для горизонтали",
+  "screen.professions.tree.no_skill_selected": "Навык не выбран",
+  "screen.professions.tree.requirements": "Требования:",
+  "screen.professions.tree.type.action": "Тип: за действия",
+  "screen.professions.tree.type.points": "Тип: за очки",
+  "screen.professions.tree.type.admin": "Тип: админский",
+  "screen.professions.tree.status.unlocked": "Статус: открыт",
+  "screen.professions.tree.status.available": "Статус: доступен для открытия",
+  "screen.professions.tree.status.locked": "Статус: пока недоступен",
+
+  "message.professions.skill_unlockable": "Навык доступен для открытия: %s"
+}

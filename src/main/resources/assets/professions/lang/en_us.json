@@ -1,0 +1,26 @@
+{
+  "key.categories.professions": "Professions",
+  "key.professions.open_screen": "Open professions menu",
+
+  "screen.professions.common.close": "Close",
+  "screen.professions.common.refresh": "Refresh",
+
+  "screen.professions.selection.title": "Profession selection",
+  "screen.professions.selection.subtitle": "Choose a profession. You can reopen this menu later with P.",
+
+  "screen.professions.tree.open_skill": "Unlock skill",
+  "screen.professions.tree.reset_profession": "Reset profession",
+  "screen.professions.tree.buy_for_points": "Buy for %s",
+  "screen.professions.tree.skill_points": "Points: %s",
+  "screen.professions.tree.drag_hint": "Drag with LMB, scroll to move, Shift + scroll for horizontal move",
+  "screen.professions.tree.no_skill_selected": "No skill selected",
+  "screen.professions.tree.requirements": "Requirements:",
+  "screen.professions.tree.type.action": "Type: action-based",
+  "screen.professions.tree.type.points": "Type: points-based",
+  "screen.professions.tree.type.admin": "Type: admin",
+  "screen.professions.tree.status.unlocked": "Status: unlocked",
+  "screen.professions.tree.status.available": "Status: available to unlock",
+  "screen.professions.tree.status.locked": "Status: locked",
+
+  "message.professions.skill_unlockable": "Skill available for unlock: %s"
+}
